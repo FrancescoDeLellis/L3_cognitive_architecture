@@ -41,7 +41,7 @@ Useful information
 - If multiple positions need to be sent concatenate them in a single string and leave the delta_t value as last item in the string.
 - The IK rig used by the animation blueprint `L3_synch` is located in the folder `L3_test\Content\Characters\Mannequins\Rigs`.
 
-## Falcon Heavy Demo
+## [Falcon Heavy](https://ars.electronica.art/futurelab/en/falcon-heavy/)
 To run the demo application with single socket:
 - Launch the python script `L3_server.py` and wait for the TCP socket to be online (see prompt messages).
 - Launch the unreal prject to establish TCP connection and render visual animation based on synchronization indexes.
